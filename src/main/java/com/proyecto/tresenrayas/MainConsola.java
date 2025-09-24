@@ -12,6 +12,8 @@ public class MainConsola {
         System.out.println();
         System.out.println(partida); // muestra tablero inicial
 
+        // Rompo con break y continue por comodidad.
+
         while (!partida.terminada()) {
             System.out.printf("Juega %s -> ", partida.getTurno());
             String line = sc.nextLine();
